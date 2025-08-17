@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Agentblazer Club</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container">
+            <a href="https://www.anurag.edu.in/" target="_blank">
+                <img src="https://www.anurag.edu.in/wp-content/uploads/2023/02/anurag-logo-2.png.webp" alt="Anurag University Logo">
+            </a>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo-club">
+                <img src="https://agentblazer-club-au.github.io/launch/Agentblazer-logo.png" alt="Agentblazer Club Logo">
+                <span>Agentblazer Club</span>
+            </a>
+            <nav id="main-nav" class="main-navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="members.html">Members</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <button id="hamburger-btn" class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+                <span class="hamburger-box">
+                    <span class="hamburger-inner"></span>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <div class="notification-banner">
+        <div class="notification-content">
+            <p>
+                <i class="fas fa-bullhorn"></i>
+                Upcoming Event: Join our Salesforce Admin Certification Bootcamp on August 24, 2025! Limited seats available.
+                <a href="events.html">Register Now &rarr;</a>
+            </p>
+            <p>
+                <i class="fas fa-bullhorn"></i>
+                Upcoming Event: Join our Salesforce Admin Certification Bootcamp on August 24, 2025! Limited seats available.
+                <a href="events.html">Register Now &rarr;</a>
+            </p>
+        </div>
+    </div>
+
+    <main>
+        <section class="section-bg">
+            <div class="container">
+                <div class="section-header">
+                     <h2>Become a Trailblazer</h2>
+                     <p>Membership in the Agentblazer Club is an investment in your future. Our application process is competitive and seeks students who are ambitious, collaborative, and passionate about technology. Are you ready to join the elite?</p>
+                </div>
+                <div class="contact-layout">
+                    <div class="join-benefits">
+                        <h3>Membership Benefits</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> <div><strong>Certification Pathways</strong><br>Follow our structured study groups and mentorship programs to earn globally recognized certifications from Salesforce and AWS.</div></li>
+                            <li><i class="fas fa-check-circle"></i> <div><strong>A Recruiter-Ready Portfolio</strong><br>Graduate with a portfolio of real-world enterprise technology projects, not just academic assignments.</div></li>
+                            <li><i class="fas fa-check-circle"></i> <div><strong>Exclusive Career Opportunities</strong><br>Gain access to a private job board with internship and new-grad roles sourced directly from our corporate partners.</div></li>
+                             <li><i class="fas fa-check-circle"></i> <div><strong>Mentorship from Insiders</strong><br>Learn from and network with alumni and professionals who have built successful careers in the exact field you're targeting.</div></li>
+                        </ul>
+                    </div>
+                    <div class="contact-form-wrapper">
+                        <h3>Membership Application</h3>
+                        <form action="#" method="POST" class="contact-form">
+                            <div class="form-grid">
+                                <div class="form-group"><label for="name">Full Name</label><input type="text" id="name" name="name" placeholder="Your Full Name" required></div>
+                                <div class="form-group"><label for="student-id">Student ID</label><input type="text" id="student-id" name="student_id" placeholder="e.g., 21341A05XX" required></div>
+                                <div class="form-group full-width"><label for="email">University Email</label><input type="email" id="email" name="email" placeholder="e.g., 21341A05XX@anurag.edu.in" required></div>
+                                <div class="form-group"><label for="year">Year of Study</label><select id="year" name="year" required><option value="">Select Year</option><option value="1">1st Year</option><option value="2">2nd Year</option><option value="3">3rd Year</option><option value="4">4th Year</option></select></div>
+                                <div class="form-group"><label for="branch">Branch</label><select id="branch" name="branch" required><option value="">Select Branch</option><option value="CSE">Computer Science & Engineering (CSE)</option><option value="IT">Information Technology (IT)</option><option value="AIML">AI & Machine Learning</option><option value="ECE">Electronics & Communication (ECE)</option><option value="Other">Other</option></select></div>
+                                <div class="form-group full-width"><label for="github">GitHub Profile URL</label><input type="url" id="github" name="github" placeholder="https://github.com/your-username"></div>
+                                <div class="form-group full-width"><label for="linkedin">LinkedIn Profile URL</label><input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/your-profile"></div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="skills">Technical Skills</label>
+                                <input type="text" id="skills" name="skills" placeholder="e.g., Python, Java, JavaScript, AWS" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="discovery">How did you hear about us?</label>
+                                <select id="discovery" name="discovery" required>
+                                    <option value="">Select an option</option>
+                                    <option value="seniors">Seniors / Friends</option>
+                                    <option value="social_media">Social Media</option>
+                                    <option value="faculty">Faculty Referral</option>
+                                    <option value="campus_event">Campus Event / Poster</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="expectations">What do you hope to achieve by joining the club?</label>
+                                <textarea id="expectations" name="expectations" rows="5" placeholder="Tell us about your goals... (Max 150 words)" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary full-width">Submit Application</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo-link">
+                        <img src="https://agentblazer-club-au.github.io/launch/Agentblazer-logo.png" alt="Agentblazer Club Logo" class="footer-logo">
+                    </a>
+                    <p>Anurag University's premier student club for enterprise tech. We build skills, earn certs, and launch careers in Salesforce, AWS, and AI.</p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="members.html">Members</a></li>
+                        <li><a href="contact.html">Join Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-heading">Contact</h3>
+                    <ul class="footer-links footer-contact">
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:contact@agentblazer.au.edu">contact@agentblazer.au.edu</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> Ghatkesar, Hyderabad</li>
+                    </ul>
+                </div>
+                 <div class="footer-section">
+                    <h3 class="footer-heading">Stay Updated</h3>
+                    <p>Subscribe to our newsletter for the latest events, workshops, and opportunities.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="GitHub" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Instagram" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="X" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Discord" class="social-icon"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Agentblazer Club | An Official Student Club of Anurag University.</p>
+            <div class="footer-legal-links">
+                <a href="#">Privacy Policy</a>
+                <span>|</span>
+                <a href="#">Code of Conduct</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
